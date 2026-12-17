@@ -1,8 +1,9 @@
-### Hi, I'm Jatin
+### Hi, I'm Jatin Shende
 
 Systems & ML engineer. I build low-level GPU/inference infrastructure and ship the dashboards that make it observable — from tensor-parallel inference in PyTorch + NCCL to cache-hierarchy simulators in C.
 
 - Currently focused on multi-GPU inference, memory hierarchies, and ML tooling
+- LinkedIn: https://www.linkedin.com/in/jatin-shende-99b497373/
 
 ---
 
