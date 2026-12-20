@@ -2,78 +2,113 @@
 
 <img src="assets/banner.png" width="100%" alt="Jatin Shende — AI, systems and software" />
 
-# Jatin Shende
+<br/>
 
-**Computer Science Undergraduate · Artificial Intelligence & Data Science · VIT Pune**
+# Hi, I'm Jatin.
 
-Building practical software across **AI/ML, systems engineering and data infrastructure**.
+### Computer Science Student · AI & Data Science
 
-[LinkedIn](https://www.linkedin.com/in/jatin-shende-99b497373/) &nbsp;·&nbsp; [GitHub Projects](https://github.com/Jat-in32006?tab=repositories)
+**Building reliable software and exploring intelligent systems.**
 
 </div>
 
 ---
 
-## Profile
+## About Me
 
-I am a third-year Computer Science student specialising in Artificial Intelligence & Data Science. I enjoy working close to the fundamentals: understanding how models behave, how systems scale, and how data moves through software.
+I'm a third-year Computer Science student at VIT Pune, specialising in Artificial Intelligence & Data Science.
 
-My current interests include machine learning, GPU computing, explainable AI, and data engineering. I value clear engineering, reproducible experiments, and building tools that solve concrete problems.
+I enjoy understanding how things work beneath the surface — from the behaviour of machine learning models to the architecture of distributed systems.
 
-## Selected projects
+Currently exploring **GPU computing, machine learning, explainable AI, and data engineering**. I learn by building, testing, and improving real projects.
 
-| Project | Overview | Focus |
-|---|---|---|
-| [Multi-GPU Parallel Inference](https://github.com/Jat-in32006/Multi-GPU-Parallel-Inference) | Tensor and pipeline parallel inference with correctness tests, GPU benchmarks, and a performance dashboard. | PyTorch · NCCL · Distributed Systems |
-| [GPU CacheSim](https://github.com/Jat-in32006/GPU-CacheSim) | Interactive simulator for GPU cache hierarchies, eviction policies, memory traces, and performance statistics. | Computer Architecture · Simulation |
-| [Kairos — Data Lineage Engine](https://github.com/Jat-in32006/data-lineage-engine) | Metadata and lineage infrastructure combining static SQL analysis, runtime evidence, and bitemporal reasoning. | Python · SQL · Data Engineering |
-| [Explainable AI Adoption Forecasting](https://github.com/Jat-in32006/Explainable-Zero-Shot-Forecasting-of-Artificial-Intelligence-Adoption-Trends) | Time-series forecasting of AI adoption trends using zero-shot models, hybrid correction, and explainability methods. | Forecasting · XAI · Chronos |
-| [Write2Math](https://github.com/Jat-in32006/Write2Math) | Converts handwritten or drawn mathematical expressions into LaTeX with a correction workflow. | AI · Mathematical Computing |
-
-## Technical interests & tools
-
-**Languages**  
-Python · C · C++ · TypeScript · SQL
-
-**Frameworks & platforms**  
-PyTorch · FastAPI · React · Next.js · Docker · PostgreSQL · Neo4j · Linux · Git
-
-**Areas of focus**  
-Machine Learning · Explainable AI · Time-Series Forecasting · GPU Computing · Distributed Inference · Data Lineage
-
-## GitHub activity
-
-<p align="center">
-  <img src="https://github-readme-activity-graph.vercel.app/graph?username=Jat-in32006&bg_color=ffffff&color=334155&line=2563eb&point=0f766e&area=true&area_color=93c5fd&hide_border=true&custom_title=Contribution%20History" width="100%" alt="GitHub contribution history" />
-</p>
+## What I'm working on
 
 <table>
 <tr>
-<td width="50%" align="center">
-<img src="https://github-readme-stats.vercel.app/api?username=Jat-in32006&show_icons=true&hide_border=true&bg_color=ffffff&title_color=1e3a8a&icon_color=0f766e&text_color=334155&rank_icon=github" width="100%" alt="GitHub statistics" />
+<td width="50%" valign="top">
+
+### Multi-GPU Parallel Inference
+
+Building tensor and pipeline parallel inference with PyTorch and NCCL, with correctness tests, GPU benchmarks, and a performance dashboard.
+
+[View project →](https://github.com/Jat-in32006/Multi-GPU-Parallel-Inference)
+
 </td>
-<td width="50%" align="center">
-<img src="https://github-readme-stats.vercel.app/api/top-langs/?username=Jat-in32006&layout=compact&hide_border=true&bg_color=ffffff&title_color=1e3a8a&text_color=334155&langs_count=6" width="100%" alt="Most used languages" />
+<td width="50%" valign="top">
+
+### Kairos · Data Lineage Engine
+
+Exploring metadata and lineage infrastructure through static SQL analysis, runtime evidence, and bitemporal reasoning.
+
+[View project →](https://github.com/Jat-in32006/data-lineage-engine)
+
+</td>
+</tr>
+<tr>
+<td width="50%" valign="top">
+
+### GPU CacheSim
+
+An interactive GPU cache simulator covering L1/L2 hierarchies, replacement policies, memory traces, and performance statistics.
+
+[View project →](https://github.com/Jat-in32006/GPU-CacheSim)
+
+</td>
+<td width="50%" valign="top">
+
+### Explainable AI Adoption Forecasting
+
+A time-series forecasting project combining zero-shot models, hybrid correction, and explainability methods.
+
+[View project →](https://github.com/Jat-in32006/Explainable-Zero-Shot-Forecasting-of-Artificial-Intelligence-Adoption-Trends)
+
 </td>
 </tr>
 </table>
 
-<p align="center">
-  <img src="https://streak-stats.demolab.com?user=Jat-in32006&hide_border=true&background=ffffff&ring=2563eb&fire=0f766e&currStreakLabel=1e3a8a&sideLabels=334155&dates=64748b" width="70%" alt="GitHub contribution streak" />
-</p>
+## Connect
 
-<p align="center">
-  <img src="https://raw.githubusercontent.com/Jat-in32006/Jat-in32006/output/github-snake-dark.svg" width="100%" alt="Animated contribution graph" />
-</p>
+<div align="center">
 
-<p align="center">
-  <sub>Contribution visualisation is refreshed automatically through GitHub Actions.</sub>
-</p>
+[![GitHub](https://img.shields.io/badge/GitHub-181717?style=flat-square&logo=github&logoColor=white)](https://github.com/Jat-in32006)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=flat-square&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/jatin-shende-99b497373/)
+
+</div>
+
+## Tech Stack
+
+<div align="center">
+
+<img src="https://skillicons.dev/icons?i=python,cpp,c,typescript,react,nextjs,fastapi,pytorch,docker,postgres,neo4j,linux,git&theme=dark" alt="Python, C++, C, TypeScript, React, Next.js, FastAPI, PyTorch, Docker, PostgreSQL, Neo4j, Linux and Git" />
+
+</div>
+
+## GitHub Statistics
+
+<div align="center">
+
+<img src="https://streak-stats.demolab.com?user=Jat-in32006&hide_border=true&background=0d1117&ring=ffffff&fire=aaaaaa&currStreakLabel=ffffff&sideLabels=c9d1d9&dates=8b949e" width="80%" alt="GitHub contribution streak" />
+
+<br/>
+
+<img src="https://github-readme-activity-graph.vercel.app/graph?username=Jat-in32006&bg_color=0d1117&color=c9d1d9&line=ffffff&point=ffffff&area=true&area_color=444444&hide_border=true&custom_title=Contribution%20Activity" width="100%" alt="GitHub contribution activity" />
+
+<br/>
+
+<img src="https://github-readme-stats.vercel.app/api?username=Jat-in32006&show_icons=true&hide_border=true&bg_color=0d1117&title_color=ffffff&icon_color=aaaaaa&text_color=c9d1d9&rank_icon=github" width="49%" alt="GitHub stats" />
+<img src="https://github-readme-stats.vercel.app/api/top-langs/?username=Jat-in32006&layout=compact&hide_border=true&bg_color=0d1117&title_color=ffffff&text_color=c9d1d9&langs_count=6" width="41%" alt="Most used languages" />
+
+<br/>
+
+<img src="https://raw.githubusercontent.com/Jat-in32006/Jat-in32006/output/github-snake-dark.svg" width="100%" alt="Animated contribution graph" />
+
+</div>
 
 ---
 
 <div align="center">
 
-*Learning continuously. Building carefully. Improving through engineering.*
+*Curious by nature. Engineering by practice.*
 
 </div>
