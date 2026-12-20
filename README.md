@@ -53,14 +53,20 @@
 ### GitHub activity
 
 <p align="center">
-  <img height="170" src="https://github-readme-stats.vercel.app/api?username=Jat-in32006&show_icons=true&hide_border=true&theme=tokyonight" alt="GitHub statistics" />
-  <img height="170" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Jat-in32006&layout=compact&hide_border=true&langs_count=8&theme=tokyonight" alt="Most used languages" />
+  <img src="https://raw.githubusercontent.com/Jat-in32006/Jat-in32006/output/github-snake-dark.svg" width="100%" alt="Animated contribution snake" />
 </p>
+
 <p align="center">
-  <img src="https://streak-stats.demolab.com?user=Jat-in32006&hide_border=true&theme=tokyonight" alt="GitHub contribution streak" />
+  <img src="https://github-readme-activity-graph.vercel.app/graph?username=Jat-in32006&bg_color=0d1117&color=70a5fd&line=38bdae&point=bf91f3&area=true&hide_border=true&custom_title=Contribution%20Timeline" width="100%" alt="Contribution timeline" />
 </p>
+
 <p align="center">
-  <img src="https://github-readme-activity-graph.vercel.app/graph?username=Jat-in32006&theme=tokyo-night&hide_border=true&area=true" width="100%" alt="GitHub activity graph" />
+  <img height="165" src="https://github-readme-stats.vercel.app/api?username=Jat-in32006&show_icons=true&hide_border=true&bg_color=0d1117&title_color=70a5fd&icon_color=38bdae&text_color=c9d1d9&rank_icon=github" alt="GitHub overview" />
+  <img height="165" src="https://streak-stats.demolab.com?user=Jat-in32006&hide_border=true&background=0d1117&ring=70a5fd&fire=bf91f3&currStreakLabel=70a5fd&sideLabels=c9d1d9&dates=8b949e" alt="Contribution streak" />
+</p>
+
+<p align="center">
+  <sub>Contribution visualisation updates automatically through GitHub Actions.</sub>
 </p>
 
 <p align="center">
