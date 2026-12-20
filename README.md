@@ -1,81 +1,68 @@
 <p align="center">
-  <img src="assets/banner.png" width="100%" alt="banner" />
+  <img src="assets/banner.png" width="100%" alt="Jatin Shende — AI, systems and software" />
 </p>
 
-<table align="center" width="100%">
-  <tr>
-    <td align="center">
-      <a href="https://github.com/Jat-in32006"><img src="https://img.shields.io/badge/GITHUB-000000?style=for-the-badge&logo=github&logoColor=white" alt="GitHub" /></a>
-      <a href="https://www.linkedin.com/in/jatin-shende-99b497373/"><img src="https://img.shields.io/badge/LINKEDIN-000000?style=for-the-badge&logo=linkedin&logoColor=0A66C2" alt="LinkedIn" /></a>
-      <a href="https://github.com/Jat-in32006?tab=repositories"><img src="https://img.shields.io/badge/PROJECTS-000000?style=for-the-badge&logo=gitbook&logoColor=white" alt="Projects" /></a>
-    </td>
-  </tr>
-  <tr>
-    <td>
-      <h3>Hey there! I'm Jatin 👋</h3>
-    </td>
-  </tr>
-  <tr>
-    <td>
-      <table width="100%">
-        <tr>
-          <td width="70%" valign="top">
-            <b>Systems & ML Engineer</b> (AI&DS Undergrad)
-            <br/><br/>
-            I'm deeply passionate about low-level GPU and inference infrastructure, and shipping the dashboards that make it observable, from tensor-parallel inference written from scratch in <b>PyTorch + NCCL</b> to GPU cache-hierarchy simulators in <b>C</b>.
-            <br/><br/>
-            Currently I'm focusing on <b>multi-GPU inference</b>, <b>GPU memory hierarchies</b> and <b>ML tooling</b>. I build things from scratch to understand them, then benchmark against <b>DeepSpeed-Inference</b> and <b>vLLM</b>.
-          </td>
-          <td width="30%" align="center" valign="middle">
-            <img src="assets/planet.png" width="200" alt="planet" />
-          </td>
-        </tr>
-      </table>
-    </td>
-  </tr>
-</table>
+<h1 align="center">Hey, I'm Jatin 👋</h1>
+<p align="center">
+  <b>Computer Science Undergraduate · Artificial Intelligence & Data Science · VIT Pune</b>
+</p>
+<p align="center">
+  I build practical software and explore the systems behind modern AI — from ML pipelines and explainability to GPU computing, data infrastructure and interactive developer tools.
+</p>
 
 <p align="center">
-  <img src="assets/strip.png" width="100%" height="10" alt="" />
+  <a href="https://www.linkedin.com/in/jatin-shende-99b497373/"><img src="https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" /></a>
+  <a href="https://github.com/Jat-in32006?tab=repositories"><img src="https://img.shields.io/badge/Projects-Explore-181717?style=for-the-badge&logo=github&logoColor=white" alt="Projects" /></a>
+  <a href="mailto:"><img src="https://img.shields.io/badge/Open%20to-Learning%20%26%20Collaboration-6C5CE7?style=for-the-badge" alt="Open to collaboration" /></a>
 </p>
 
-### 💻 Tech Stack
+---
+
+### About me
+
+- 🎓 Third-year CSE student specialising in **Artificial Intelligence & Data Science** at VIT Pune.
+- 🧠 Interested in **machine learning, AI systems, GPU computing, data engineering and explainable AI**.
+- 🛠️ I enjoy understanding how things work under the hood, then turning that understanding into usable projects.
+- 🌱 Currently exploring multi-GPU inference, model evaluation, data lineage and reliable AI-powered applications.
+- 🤝 Interested in meaningful engineering collaborations, internships and open-source work.
+
+### Featured projects
+
+| Project | What I've been building |
+|---|---|
+| [Multi-GPU Parallel Inference](https://github.com/Jat-in32006/Multi-GPU-Parallel-Inference) | Tensor and pipeline parallel inference in PyTorch with NCCL, correctness tests, GPU benchmarks and a performance dashboard. Verified runs include two Tesla T4 GPUs. |
+| [GPU CacheSim](https://github.com/Jat-in32006/GPU-CacheSim) | An interactive GPU cache-hierarchy simulator with L1/L2 caches, FIFO/LRU/LFU eviction, memory traces and live statistics. |
+| [Kairos — Data Lineage Engine](https://github.com/Jat-in32006/data-lineage-engine) | Metadata and data-lineage infrastructure combining static SQL analysis, runtime evidence and bitemporal reasoning. |
+| [Explainable AI Adoption Forecasting](https://github.com/Jat-in32006/Explainable-Zero-Shot-Forecasting-of-Artificial-Intelligence-Adoption-Trends) | A forecasting and explainability pipeline exploring AI-adoption trends using time-series models, hybrid correction and XAI techniques. |
+| [Write2Math](https://github.com/Jat-in32006/Write2Math) | A tool for converting handwritten or drawn mathematical expressions into LaTeX, with a correction workflow. |
+
+### Tech I work with
 
 <p>
-  <img src="https://skillicons.io/icons?i=python,c,ts,react,fastapi,pytorch,neo4j,docker,linux,git&theme=dark" alt="Tech stack" />
+  <img src="https://skillicons.dev/icons?i=python,cpp,c,typescript,react,nextjs,fastapi,pytorch,docker,postgres,neo4j,linux,git&theme=dark" alt="Python, C++, C, TypeScript, React, Next.js, FastAPI, PyTorch, Docker, PostgreSQL, Neo4j, Linux and Git" />
 </p>
+
 <p>
-  <img src="https://img.shields.io/badge/CUDA%2FNCCL-76B900?style=flat-square&logo=nvidia&logoColor=white" alt="CUDA/NCCL" />
-  <img src="https://img.shields.io/badge/vLLM-30A2FF?style=flat-square" alt="vLLM" />
-  <img src="https://img.shields.io/badge/DeepSpeed-0078D4?style=flat-square" alt="DeepSpeed" />
+  <img src="https://img.shields.io/badge/Machine%20Learning-222222?style=flat-square" alt="Machine Learning" />
+  <img src="https://img.shields.io/badge/Time%20Series%20Forecasting-222222?style=flat-square" alt="Time series forecasting" />
+  <img src="https://img.shields.io/badge/Explainable%20AI-222222?style=flat-square" alt="Explainable AI" />
+  <img src="https://img.shields.io/badge/CUDA%20%2F%20NCCL-76B900?style=flat-square&logo=nvidia&logoColor=white" alt="CUDA and NCCL" />
+  <img src="https://img.shields.io/badge/SQL-4479A1?style=flat-square&logo=postgresql&logoColor=white" alt="SQL" />
 </p>
 
-### 📊 GitHub Stats
+### GitHub activity
 
 <p align="center">
-  <img height="170" src="https://github-readme-stats.vercel.app/api?username=Jat-in32006&show_icons=true&hide_border=true&count_private=true&theme=tokyonight" alt="GitHub stats" />
-  <img height="170" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Jat-in32006&layout=compact&hide_border=true&langs_count=8&theme=tokyonight" alt="Top languages" />
+  <img height="170" src="https://github-readme-stats.vercel.app/api?username=Jat-in32006&show_icons=true&hide_border=true&theme=tokyonight" alt="GitHub statistics" />
+  <img height="170" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Jat-in32006&layout=compact&hide_border=true&langs_count=8&theme=tokyonight" alt="Most used languages" />
 </p>
 <p align="center">
-  <img src="https://streak-stats.demolab.com?user=Jat-in32006&hide_border=true&theme=tokyonight" alt="GitHub streak" />
+  <img src="https://streak-stats.demolab.com?user=Jat-in32006&hide_border=true&theme=tokyonight" alt="GitHub contribution streak" />
 </p>
-
-### 📈 Activity Graph
-
 <p align="center">
-  <img src="https://github-readme-activity-graph.vercel.app/graph?username=Jat-in32006&theme=tokyo-night&hide_border=true&area=true" width="100%" alt="Activity graph" />
-</p>
-
-### 🐍 Commit Activity
-
-<p align="center">
-  <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Jat-in32006/Jat-in32006/output/github-snake-dark.svg" />
-    <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/Jat-in32006/Jat-in32006/output/github-snake.svg" />
-    <img alt="Contribution snake" src="https://raw.githubusercontent.com/Jat-in32006/Jat-in32006/output/github-snake-dark.svg" />
-  </picture>
+  <img src="https://github-readme-activity-graph.vercel.app/graph?username=Jat-in32006&theme=tokyo-night&hide_border=true&area=true" width="100%" alt="GitHub activity graph" />
 </p>
 
 <p align="center">
-  <img src="assets/strip.png" width="100%" height="10" alt="" />
+  <i>Always learning. Building to understand. Improving one project at a time.</i>
 </p>
