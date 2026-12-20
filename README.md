@@ -70,23 +70,19 @@ Time-series forecasting combining zero-shot models, hybrid correction, and expla
 ## ✦ Under the Night Sky
 
 <p align="center">
-  <img src="https://github-readme-activity-graph.vercel.app/graph?username=Jat-in32006&bg_color=080D1B&color=C7D2FE&line=668CFF&point=F5D58A&area=true&area_color=253B70&hide_border=true&custom_title=Contribution%20Constellation" width="100%" alt="GitHub contribution activity" />
+  <img src="https://github-readme-stats.vercel.app/api?username=Jat-in32006&show_icons=true&hide_border=true&bg_color=080D1B&title_color=9CB5FF&icon_color=F5D58A&text_color=DCE5FF&rank_icon=github" width="100%" alt="GitHub statistics" />
 </p>
 
 <table>
 <tr>
 <td width="50%" align="center">
-<img src="https://github-readme-stats.vercel.app/api?username=Jat-in32006&show_icons=true&hide_border=true&bg_color=080D1B&title_color=9CB5FF&icon_color=F5D58A&text_color=DCE5FF&rank_icon=github" width="100%" alt="GitHub statistics" />
+<img src="https://github-readme-stats.vercel.app/api/top-langs/?username=Jat-in32006&layout=compact&hide_border=true&bg_color=080D1B&title_color=9CB5FF&text_color=DCE5FF&langs_count=6" width="100%" alt="Most used languages" />
 </td>
 <td width="50%" align="center">
-<img src="https://github-readme-stats.vercel.app/api/top-langs/?username=Jat-in32006&layout=compact&hide_border=true&bg_color=080D1B&title_color=9CB5FF&text_color=DCE5FF&langs_count=6" width="100%" alt="Most used languages" />
+<img src="https://streak-stats.demolab.com?user=Jat-in32006&hide_border=true&background=080D1B&ring=668CFF&fire=F5D58A&currStreakLabel=9CB5FF&sideLabels=DCE5FF&dates=8290B5" width="100%" alt="GitHub contribution streak" />
 </td>
 </tr>
 </table>
-
-<p align="center">
-  <img src="https://streak-stats.demolab.com?user=Jat-in32006&hide_border=true&background=080D1B&ring=668CFF&fire=F5D58A&currStreakLabel=9CB5FF&sideLabels=DCE5FF&dates=8290B5" width="75%" alt="GitHub contribution streak" />
-</p>
 
 <p align="center">
   <img src="https://raw.githubusercontent.com/Jat-in32006/Jat-in32006/output/github-snake-dark.svg" width="100%" alt="Animated contribution graph" />
