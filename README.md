@@ -50,23 +50,34 @@
   <img src="https://img.shields.io/badge/SQL-4479A1?style=flat-square&logo=postgresql&logoColor=white" alt="SQL" />
 </p>
 
-### GitHub activity
+### 📊 GitHub activity
 
 <p align="center">
-  <img src="https://raw.githubusercontent.com/Jat-in32006/Jat-in32006/output/github-snake-dark.svg" width="100%" alt="Animated contribution snake" />
+  <img src="https://github-readme-activity-graph.vercel.app/graph?username=Jat-in32006&bg_color=1a1b27&color=c0caf5&line=7aa2f7&point=bb9af7&area_color=7aa2f7&area=true&hide_border=true&custom_title=My%20Contribution%20Timeline" width="100%" alt="GitHub contribution timeline" />
+</p>
+
+<table>
+  <tr>
+    <td width="50%" align="center">
+      <img src="https://github-readme-stats.vercel.app/api?username=Jat-in32006&show_icons=true&hide_border=true&bg_color=1a1b27&title_color=7aa2f7&icon_color=bb9af7&text_color=c0caf5&rank_icon=github" width="100%" alt="GitHub statistics" />
+    </td>
+    <td width="50%" align="center">
+      <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=Jat-in32006&layout=compact&hide_border=true&bg_color=1a1b27&title_color=7aa2f7&text_color=c0caf5&langs_count=6" width="100%" alt="Most used programming languages" />
+    </td>
+  </tr>
+  <tr>
+    <td colspan="2" align="center">
+      <img src="https://streak-stats.demolab.com?user=Jat-in32006&hide_border=true&background=1a1b27&ring=7aa2f7&fire=bb9af7&currStreakLabel=7aa2f7&sideLabels=c0caf5&dates=9aa5ce" width="70%" alt="GitHub contribution streak" />
+    </td>
+  </tr>
+</table>
+
+<p align="center">
+  <img src="https://raw.githubusercontent.com/Jat-in32006/Jat-in32006/output/github-snake-dark.svg" width="100%" alt="Animated GitHub contribution snake" />
 </p>
 
 <p align="center">
-  <img src="https://github-readme-activity-graph.vercel.app/graph?username=Jat-in32006&bg_color=0d1117&color=70a5fd&line=38bdae&point=bf91f3&area=true&hide_border=true&custom_title=Contribution%20Timeline" width="100%" alt="Contribution timeline" />
-</p>
-
-<p align="center">
-  <img height="165" src="https://github-readme-stats.vercel.app/api?username=Jat-in32006&show_icons=true&hide_border=true&bg_color=0d1117&title_color=70a5fd&icon_color=38bdae&text_color=c9d1d9&rank_icon=github" alt="GitHub overview" />
-  <img height="165" src="https://streak-stats.demolab.com?user=Jat-in32006&hide_border=true&background=0d1117&ring=70a5fd&fire=bf91f3&currStreakLabel=70a5fd&sideLabels=c9d1d9&dates=8b949e" alt="Contribution streak" />
-</p>
-
-<p align="center">
-  <sub>Contribution visualisation updates automatically through GitHub Actions.</sub>
+  <sub>Contribution visuals refresh automatically through GitHub Actions.</sub>
 </p>
 
 <p align="center">
