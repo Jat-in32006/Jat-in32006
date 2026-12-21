@@ -4,9 +4,9 @@
 
 <br/>
 
-<img src="https://readme-typing-svg.demolab.com?font=Space+Grotesk&weight=700&size=46&duration=2500&pause=100000&color=FF4B3E&center=true&vCenter=true&width=700&height=70&lines=Jatin+Shende" alt="Jatin Shende" />
+# Jatin Shende
 
-<img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=500&size=18&duration=3200&pause=1400&color=7B6CF6&center=true&vCenter=true&width=700&height=40&lines=Building+intelligent+systems%2C+one+experiment+at+a+time;Machine+learning+%C2%B7+GPU+computing;Explainable+AI+%C2%B7+Data+engineering" alt="Building intelligent systems, one experiment at a time" />
+**Machine learning · GPU computing · Data engineering**
 
 <br/>
 
@@ -31,40 +31,25 @@ My current interests include **machine learning, GPU computing, explainable AI, 
 
 ## ✦ Selected Work
 
-<table>
-<tr>
-<td width="50%" valign="top">
+### [Multi-GPU Parallel Inference](https://github.com/Jat-in32006/Multi-GPU-Parallel-Inference) · team project
+Tensor and pipeline parallelism in PyTorch and NCCL. On 2 × Tesla T4, llama-8b ran out of memory on one GPU and fit across two.
 
-**[Multi-GPU Parallel Inference](https://github.com/Jat-in32006/Multi-GPU-Parallel-Inference)**
+### [Keyscape](https://github.com/Jat-in32006/keyscape)
+A touch typing trainer in a 3D room. `React` `Three.js` `Vite`
 
-Tensor and pipeline parallel inference with PyTorch and NCCL, including correctness tests, GPU benchmarks, and a performance dashboard.
+<a href="https://github.com/Jat-in32006/keyscape"><img src="https://raw.githubusercontent.com/Jat-in32006/keyscape/main/screenshots/02-typing-in-progress.png" width="100%" alt="Keyscape typing lesson with a 3D keyboard, finger guides and live speed and accuracy" /></a>
 
-</td>
-<td width="50%" valign="top">
+### [GPU CacheSim](https://github.com/Jat-in32006/GPU-Cache-Memory-Hierarchy-Simulator)
+A C++ GPU cache simulator with a dashboard to configure, run and visualise it. `C++` `Next.js` `TypeScript`
 
-**Kairos — Data Lineage Engine** · *private*
+### [NutriScan AI](https://github.com/Jat-in32006/Food-Calorie-Analyzer)
+Detects Indian foods in a photo and estimates calories. `YOLOv5` `OpenCV` `FastAPI`
 
-Metadata and lineage infrastructure combining static SQL analysis, runtime evidence, and bitemporal reasoning.
+### Kairos, a data lineage engine · group project
+Bi-temporal lineage that rebuilds the graph as of a past date. `FastAPI` `Neo4j` `OpenLineage` · [Live](https://data-lineage-engine-5i2x.vercel.app)
 
-</td>
-</tr>
-<tr>
-<td width="50%" valign="top">
-
-**[GPU CacheSim](https://github.com/Jat-in32006/GPU-Cache-Memory-Hierarchy-Simulator)**
-
-An interactive GPU cache simulator covering L1/L2 hierarchies, replacement policies, memory traces, and performance statistics.
-
-</td>
-<td width="50%" valign="top">
-
-**Explainable AI Adoption Forecasting** · *private*
-
-Time-series forecasting combining zero-shot models, hybrid correction, and explainability methods.
-
-</td>
-</tr>
-</table>
+### Explainable AI Adoption Forecasting · private
+Time-series forecasting that combines zero-shot models, hybrid correction and explainability methods.
 
 ## ✦ Technologies
 
@@ -74,26 +59,10 @@ Time-series forecasting combining zero-shot models, hybrid correction, and expla
 
 </div>
 
-## ✦ Under the Night Sky
-
-<p align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=Jat-in32006&show_icons=true&hide_border=true&bg_color=080D1B&title_color=9CB5FF&icon_color=F5D58A&text_color=DCE5FF&rank_icon=github" width="100%" alt="GitHub statistics" />
-</p>
-
-<table>
-<tr>
-<td width="50%" align="center">
-<img src="https://github-readme-stats.vercel.app/api/top-langs/?username=Jat-in32006&layout=compact&hide_border=true&bg_color=080D1B&title_color=9CB5FF&text_color=DCE5FF&langs_count=6" width="100%" alt="Most used languages" />
-</td>
-<td width="50%" align="center">
-<img src="https://streak-stats.demolab.com?user=Jat-in32006&hide_border=true&background=080D1B&ring=668CFF&fire=F5D58A&currStreakLabel=9CB5FF&sideLabels=DCE5FF&dates=8290B5" width="100%" alt="GitHub contribution streak" />
-</td>
-</tr>
-</table>
-
-<p align="center">
-  <img src="https://raw.githubusercontent.com/Jat-in32006/Jat-in32006/output/github-snake-dark.svg" width="100%" alt="Animated contribution graph" />
-</p>
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Jat-in32006/Jat-in32006/output/github-snake-dark.svg" />
+  <img src="https://raw.githubusercontent.com/Jat-in32006/Jat-in32006/output/github-snake.svg" width="100%" alt="Animated contribution graph" />
+</picture>
 
 <div align="center">
 
