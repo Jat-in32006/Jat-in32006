@@ -1,6 +1,6 @@
 <div align="center">
 
-<img src="assets/banner.gif" width="100%" alt="Jatin Shende — a glowing halftone moon drifting through red and indigo waves" />
+<img src="assets/banner-creation.gif" width="100%" alt="Jatin Shende — a Renaissance fresco of two reaching hands dissolving into glowing pixels" />
 
 <br/>
 
