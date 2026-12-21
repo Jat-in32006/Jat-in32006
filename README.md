@@ -87,8 +87,6 @@ class Jatin:
 
 <img src="https://streak-stats.demolab.com?user=Jat-in32006&hide_border=true&background=080D1B&ring=668CFF&fire=F5D58A&currStreakNum=DCE5FF&sideNums=DCE5FF&currStreakLabel=9CB5FF&sideLabels=DCE5FF&dates=8290B5" alt="GitHub contribution streak" />
 
-<img src="https://github-readme-activity-graph.vercel.app/graph?username=Jat-in32006&bg_color=080D1B&color=DCE5FF&line=7B6CF6&point=F5D58A&area=true&hide_border=true" width="100%" alt="Contribution activity graph" />
-
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Jat-in32006/Jat-in32006/output/github-snake-dark.svg" />
   <img src="https://raw.githubusercontent.com/Jat-in32006/Jat-in32006/output/github-snake.svg" width="100%" alt="Animated contribution graph" />
