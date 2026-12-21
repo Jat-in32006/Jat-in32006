@@ -21,46 +21,15 @@ I'm a third-year Computer Science student specialising in Artificial Intelligenc
 
 ## ✦ Selected Work
 
-<table>
-<tr>
-<td width="50%" valign="top">
-<h3><a href="https://github.com/Jat-in32006/Multi-GPU-Parallel-Inference">Multi-GPU Parallel Inference</a></h3>
-<a href="https://github.com/Jat-in32006/Multi-GPU-Parallel-Inference"><img src="https://raw.githubusercontent.com/Jat-in32006/Multi-GPU-Parallel-Inference/HEAD/docs/img/dashboard-memory-planner.png" width="100%" alt="Memory planner showing which GPU splits fit a model" /></a>
-<p>Tensor and pipeline parallelism across GPUs. Team project.</p>
-<p><code>PyTorch</code> <code>NCCL</code></p>
-</td>
-<td width="50%" valign="top">
-<h3><a href="https://github.com/Jat-in32006/keyscape">Keyscape</a></h3>
-<a href="https://github.com/Jat-in32006/keyscape"><img src="https://raw.githubusercontent.com/Jat-in32006/keyscape/HEAD/screenshots/02-typing-in-progress.png" width="100%" alt="Typing lesson with a 3D keyboard and finger guides" /></a>
-<p>A touch typing trainer in a 3D room.</p>
-<p><code>React</code> <code>Three.js</code> <code>Vite</code></p>
-</td>
-</tr>
-<tr>
-<td width="50%" valign="top">
-<h3><a href="https://github.com/Jat-in32006/GPU-Cache-Memory-Hierarchy-Simulator">GPU CacheSim</a></h3>
-<p>Configure, run and visualise a GPU cache hierarchy.</p>
-<p><code>C++</code> <code>Next.js</code> <code>TypeScript</code></p>
-</td>
-<td width="50%" valign="top">
-<h3><a href="https://github.com/Jat-in32006/Food-Calorie-Analyzer">NutriScan AI</a></h3>
-<p>Detects Indian foods in a photo and estimates calories.</p>
-<p><code>YOLOv5</code> <code>OpenCV</code> <code>FastAPI</code></p>
-</td>
-</tr>
-<tr>
-<td width="50%" valign="top">
-<h3><a href="https://data-lineage-engine-5i2x.vercel.app">Kairos</a></h3>
-<p>Bi-temporal data lineage engine. Group project.</p>
-<p><code>FastAPI</code> <code>Neo4j</code> <code>OpenLineage</code></p>
-</td>
-<td width="50%" valign="top">
-<h3>Explainable AI Adoption Forecasting</h3>
-<p>Zero-shot forecasting with hybrid correction. Private.</p>
-<p><code>Time series</code> <code>XAI</code></p>
-</td>
-</tr>
-</table>
+<img src="assets/projects.svg" width="100%" alt="Multi-GPU Inference (team), Keyscape, GPU CacheSim, NutriScan AI, Kairos (group) and AI Adoption Forecasting (private)" />
+
+<p align="center">
+  <a href="https://github.com/Jat-in32006/Multi-GPU-Parallel-Inference"><b>Multi-GPU Inference</b></a> ·
+  <a href="https://github.com/Jat-in32006/keyscape"><b>Keyscape</b></a> ·
+  <a href="https://github.com/Jat-in32006/GPU-Cache-Memory-Hierarchy-Simulator"><b>GPU CacheSim</b></a> ·
+  <a href="https://github.com/Jat-in32006/Food-Calorie-Analyzer"><b>NutriScan AI</b></a> ·
+  <a href="https://data-lineage-engine-5i2x.vercel.app"><b>Kairos (live)</b></a>
+</p>
 
 ## ✦ Toolbox
 
