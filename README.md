@@ -1,6 +1,6 @@
 <div align="center">
 
-<img src="assets/banner.jpg" width="100%" alt="Jatin Shende — a halftone moon over a red and indigo sky" />
+<img src="assets/banner.gif" width="100%" alt="Jatin Shende — a glowing halftone moon drifting through red and indigo waves" />
 
 <br/>
 
