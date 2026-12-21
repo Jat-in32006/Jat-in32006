@@ -62,6 +62,8 @@ I'm a third-year Computer Science student specialising in Artificial Intelligenc
 
 <div align="center">
 
+<img src="profile-3d-contrib/profile-night-rainbow.svg" width="100%" alt="3D contribution graph" />
+
 <img src="https://streak-stats.demolab.com?user=Jat-in32006&hide_border=true&background=080D1B&ring=668CFF&fire=F5D58A&currStreakNum=DCE5FF&sideNums=DCE5FF&currStreakLabel=9CB5FF&sideLabels=DCE5FF&dates=8290B5" alt="GitHub contribution streak" />
 
 <picture>
