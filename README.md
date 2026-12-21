@@ -15,13 +15,9 @@
 
 ## ✦ About Me
 
-```python
-class Jatin:
-    year      = "Third-year Computer Science"
-    focus     = "Artificial Intelligence & Data Science"
-    interests = ["machine learning", "GPU computing", "explainable AI", "data engineering"]
-    method    = ["build", "test", "improve"]
-```
+I'm a third-year Computer Science student specialising in Artificial Intelligence & Data Science. I learn by building, testing, and improving real projects.
+
+<img src="assets/about-animated.svg" width="100%" alt="Focus areas: machine learning, GPU computing, explainable AI, data engineering, beside an animated neural network" />
 
 ## ✦ Selected Work
 
