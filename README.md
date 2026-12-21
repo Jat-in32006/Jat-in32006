@@ -92,6 +92,10 @@ Time-series forecasting combining zero-shot models, hybrid correction, and expla
 </table>
 
 <p align="center">
+  <img src="https://github-profile-trophy.vercel.app/?username=Jat-in32006&title=Commits,Repositories,MultiLanguage,PullRequest,Issues,Experience&theme=onedark&no-bg=true&no-frame=true&column=-1&margin-w=12" alt="GitHub trophies" />
+</p>
+
+<p align="center">
   <img src="https://raw.githubusercontent.com/Jat-in32006/Jat-in32006/output/github-snake-dark.svg" width="100%" alt="Animated contribution graph" />
 </p>
 
