@@ -42,7 +42,7 @@ Tensor and pipeline parallel inference with PyTorch and NCCL, including correctn
 </td>
 <td width="50%" valign="top">
 
-**[Kairos — Data Lineage Engine](https://github.com/Jat-in32006/data-lineage-engine)**
+**Kairos — Data Lineage Engine** · *private*
 
 Metadata and lineage infrastructure combining static SQL analysis, runtime evidence, and bitemporal reasoning.
 
@@ -51,14 +51,14 @@ Metadata and lineage infrastructure combining static SQL analysis, runtime evide
 <tr>
 <td width="50%" valign="top">
 
-**[GPU CacheSim](https://github.com/Jat-in32006/GPU-CacheSim)**
+**[GPU CacheSim](https://github.com/Jat-in32006/GPU-Cache-Memory-Hierarchy-Simulator)**
 
 An interactive GPU cache simulator covering L1/L2 hierarchies, replacement policies, memory traces, and performance statistics.
 
 </td>
 <td width="50%" valign="top">
 
-**[Explainable AI Adoption Forecasting](https://github.com/Jat-in32006/Explainable-Zero-Shot-Forecasting-of-Artificial-Intelligence-Adoption-Trends)**
+**Explainable AI Adoption Forecasting** · *private*
 
 Time-series forecasting combining zero-shot models, hybrid correction, and explainability methods.
 
