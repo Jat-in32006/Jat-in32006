@@ -4,17 +4,24 @@
 
 <br/>
 
-# Jatin Shende
+<img src="https://readme-typing-svg.demolab.com?font=Space+Grotesk&weight=700&size=46&duration=2500&pause=100000&color=FF4B3E&center=true&vCenter=true&width=700&height=70&lines=Jatin+Shende" alt="Jatin Shende" />
 
-**Computer Science · AI & Data Science · VIT Pune**
+<img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=500&size=18&duration=3200&pause=1400&color=7B6CF6&center=true&vCenter=true&width=700&height=40&lines=Building+intelligent+systems%2C+one+experiment+at+a+time;Machine+learning+%C2%B7+GPU+computing;Explainable+AI+%C2%B7+Data+engineering" alt="Building intelligent systems, one experiment at a time" />
 
-*Building intelligent systems, one experiment at a time.*
+<br/>
 
-[LinkedIn](https://www.linkedin.com/in/jatin-shende-99b497373/) &nbsp;·&nbsp; [Repositories](https://github.com/Jat-in32006?tab=repositories)
+<img src="https://img.shields.io/badge/Computer%20Science-3B2A8F?style=for-the-badge" alt="Computer Science" />
+<img src="https://img.shields.io/badge/AI%20%26%20Data%20Science-FF4B3E?style=for-the-badge" alt="AI & Data Science" />
+<img src="https://img.shields.io/badge/VIT%20Pune-B07A12?style=for-the-badge" alt="VIT Pune" />
+
+<br/><br/>
+
+<a href="https://www.linkedin.com/in/jatin-shende-99b497373/"><img src="https://img.shields.io/badge/LINKEDIN-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" /></a>
+<a href="https://github.com/Jat-in32006?tab=repositories"><img src="https://img.shields.io/badge/REPOSITORIES-181717?style=for-the-badge&logo=github&logoColor=white" alt="Repositories" /></a>
 
 </div>
 
----
+<img src="assets/divider.png" width="100%" height="4" alt="" />
 
 ## ✦ About Me
 
