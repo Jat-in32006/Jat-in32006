@@ -21,14 +21,17 @@ I'm a third-year Computer Science student specialising in Artificial Intelligenc
 
 ## ✦ Selected Work
 
-<img src="assets/projects.svg" width="100%" alt="Multi-GPU Inference (team), Keyscape, GPU CacheSim, NutriScan AI, Kairos (group) and AI Adoption Forecasting (private)" />
-
 <p align="center">
-  <a href="https://github.com/Jat-in32006/Multi-GPU-Parallel-Inference"><b>Multi-GPU Inference</b></a> ·
-  <a href="https://github.com/Jat-in32006/keyscape"><b>Keyscape</b></a> ·
-  <a href="https://github.com/Jat-in32006/GPU-Cache-Memory-Hierarchy-Simulator"><b>GPU CacheSim</b></a> ·
-  <a href="https://github.com/Jat-in32006/Food-Calorie-Analyzer"><b>NutriScan AI</b></a> ·
-  <a href="https://data-lineage-engine-5i2x.vercel.app"><b>Kairos (live)</b></a>
+  <a href="https://github.com/Jat-in32006/Multi-GPU-Parallel-Inference"><img src="assets/card-1.svg" width="49%" alt="Multi-GPU Inference: tensor and pipeline parallelism across GPUs" /></a>
+  <a href="https://github.com/Jat-in32006/keyscape"><img src="assets/card-2.svg" width="49%" alt="Keyscape: a touch typing trainer in a 3D room" /></a>
+</p>
+<p align="center">
+  <a href="https://github.com/Jat-in32006/GPU-Cache-Memory-Hierarchy-Simulator"><img src="assets/card-3.svg" width="49%" alt="GPU CacheSim: configure, run and visualise a GPU cache hierarchy" /></a>
+  <a href="https://github.com/Jat-in32006/Food-Calorie-Analyzer"><img src="assets/card-4.svg" width="49%" alt="NutriScan AI: detects Indian foods in a photo and estimates calories" /></a>
+</p>
+<p align="center">
+  <a href="https://github.com/Jat-in32006/Lineage-Engine"><img src="assets/card-5.svg" width="49%" alt="Kairos: bi-temporal data lineage engine" /></a>
+  <img src="assets/card-6.svg" width="49%" alt="AI Adoption Forecasting: zero-shot forecasting with hybrid correction (private)" />
 </p>
 
 ## ✦ Toolbox
