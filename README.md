@@ -15,7 +15,7 @@
 
 ## ✦ About Me
 
-I'm a third-year Computer Science student specialising in Artificial Intelligence & Data Science. I learn by building, testing, and improving real projects.
+Third-year Computer Science student at VIT Pune, specialising in Artificial Intelligence & Data Science. I like understanding why systems behave the way they do, then building something to test it: splitting a language model across GPUs, tracing how data changes over time, or explaining a forecast instead of just reporting it.
 
 <img src="assets/about-animated.svg?v=2" width="100%" alt="Focus areas: machine learning, GPU computing, explainable AI, data engineering, beside an animated neural network" />
 
