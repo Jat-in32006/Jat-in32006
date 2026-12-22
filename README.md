@@ -61,10 +61,6 @@ I'm a third-year Computer Science student specialising in Artificial Intelligenc
 
 </div>
 
-<p align="center">
-  <img src="assets/cat.gif" width="600" alt="Black and white halftone animation of a running cat" />
-</p>
-
 ## ✦ Under the Night Sky
 
 <div align="center">
