@@ -30,7 +30,7 @@ Third-year Computer Science student at VIT Pune, specialising in Artificial Inte
   <a href="https://github.com/Jat-in32006/Food-Calorie-Analyzer"><img src="assets/card-4.svg?v=2" width="49%" alt="NutriScan AI: detects Indian foods in a photo and estimates calories" /></a>
 </p>
 <p align="center">
-  <a href="https://github.com/Jat-in32006/Lineage-Engine"><img src="assets/card-5.svg?v=2" width="49%" alt="Kairos: bi-temporal data lineage engine" /></a>
+  <a href="https://github.com/ashwin-v-s/data-lineage-engine"><img src="assets/card-5.svg?v=2" width="49%" alt="Kairos: bi-temporal data lineage engine" /></a>
   <img src="assets/card-6.svg?v=2" width="49%" alt="AI Adoption Forecasting: zero-shot forecasting with hybrid correction (private)" />
 </p>
 
