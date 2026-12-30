@@ -22,16 +22,16 @@ Third-year Computer Science student at VIT Pune, specialising in Artificial Inte
 ## ✦ Selected Work
 
 <p align="center">
-  <a href="https://github.com/Jat-in32006/Multi-GPU-Parallel-Inference"><img src="assets/cover-1.svg" width="49%" alt="Multi-GPU Inference: tensor and pipeline parallelism across GPUs" /></a>
-  <a href="https://github.com/Jat-in32006/keyscape"><img src="assets/cover-2.svg" width="49%" alt="Keyscape: a touch typing trainer in a 3D room" /></a>
+  <a href="https://github.com/Jat-in32006/Multi-GPU-Parallel-Inference"><picture><source media="(max-width: 600px)" srcset="assets/cover-1.svg" /><img src="assets/wide-1.svg" width="100%" alt="Multi-GPU Inference: tensor and pipeline parallelism across GPUs" /></picture></a>
 </p>
 <p align="center">
-  <a href="https://github.com/Jat-in32006/GPU-Cache-Memory-Hierarchy-Simulator"><img src="assets/cover-3.svg" width="49%" alt="GPU CacheSim: configure, run and visualise a GPU cache hierarchy" /></a>
-  <a href="https://github.com/Jat-in32006/Food-Calorie-Analyzer"><img src="assets/cover-4.svg" width="49%" alt="NutriScan AI: detects Indian foods in a photo and estimates calories" /></a>
+  <a href="https://github.com/Jat-in32006/keyscape"><img src="assets/cover-2.svg" width="400" alt="Keyscape: a touch typing trainer in a 3D room" /></a>
+  <a href="https://github.com/Jat-in32006/GPU-Cache-Memory-Hierarchy-Simulator"><img src="assets/cover-3.svg" width="400" alt="GPU CacheSim: configure, run and visualise a GPU cache hierarchy" /></a>
+  <a href="https://github.com/Jat-in32006/Food-Calorie-Analyzer"><img src="assets/cover-4.svg" width="400" alt="NutriScan AI: detects Indian foods in a photo and estimates calories" /></a>
+  <a href="https://github.com/ashwin-v-s/data-lineage-engine"><img src="assets/cover-5.svg" width="400" alt="Kairos: bi-temporal data lineage engine" /></a>
 </p>
 <p align="center">
-  <a href="https://github.com/ashwin-v-s/data-lineage-engine"><img src="assets/cover-5.svg" width="49%" alt="Kairos: bi-temporal data lineage engine" /></a>
-  <img src="assets/cover-6.svg" width="49%" alt="AI Adoption Forecasting: zero-shot forecasting with hybrid correction (private)" />
+  <picture><source media="(max-width: 600px)" srcset="assets/cover-6.svg" /><img src="assets/wide-6.svg" width="100%" alt="AI Adoption Forecasting: zero-shot forecasting with hybrid correction (private)" /></picture>
 </p>
 
 ## ✦ Toolbox
