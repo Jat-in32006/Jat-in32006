@@ -67,7 +67,7 @@ Third-year Computer Science student at VIT Pune, specialising in Artificial Inte
 
 <img src="profile-3d-contrib/profile-night-rainbow.svg" width="100%" alt="3D contribution graph" />
 
-<img src="https://streak-stats.demolab.com?user=Jat-in32006&hide_border=true&background=080D1B&ring=668CFF&fire=F5D58A&currStreakNum=DCE5FF&sideNums=DCE5FF&currStreakLabel=9CB5FF&sideLabels=DCE5FF&dates=8290B5" alt="GitHub contribution streak" />
+<img src="https://streak-stats.demolab.com?user=Jat-in32006&hide_current_streak=true&hide_total_contributions=true&card_width=420&hide_border=true&background=080D1B&sideNums=F5D58A&sideLabels=DCE5FF&dates=8290B5" alt="Longest GitHub contribution streak" />
 
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Jat-in32006/Jat-in32006/output/github-snake-dark.svg" />
